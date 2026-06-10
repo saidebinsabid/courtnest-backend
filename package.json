@@ -4,8 +4,8 @@
   "description": "Express.js API server for CourtNest",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js"
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon index.js"
   },
   "dependencies": {
     "cookie-parser": "^1.4.6",
